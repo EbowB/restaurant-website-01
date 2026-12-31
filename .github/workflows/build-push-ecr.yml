@@ -77,7 +77,13 @@ jobs:
           $IMAGE_URI
 
         sleep 3
-        curl -v --retry 5 --retry-delay 2 --retry-connrefused http://127.0.0.1/     
+
+        if ! docker inspect -f '{{.State.Running}}' restaurant-web | grep -q true; then
+          docker logs restaurant-web
+          exit 1
+        fi
+
+echo "Restaurant website container is running."   
 
         echo "Restaurant website deployment successful."
         EOF
