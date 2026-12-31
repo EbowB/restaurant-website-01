@@ -144,21 +144,34 @@ restaurant-website-docker-cicd/
 
 The following screenshots will document the implementation:
 
-1. Restaurant website running in the browser.
+## 1. Restaurant website running in the browser.
+
 <img width="1894" height="946" alt="image" src="https://github.com/user-attachments/assets/0a0338a9-a25d-4cf1-86b5-ad69270fc6e0" />
 
-2. Successful GitHub Actions CI/CD execution.
+<img width="843" height="663" alt="image" src="https://github.com/user-attachments/assets/e160b683-e44d-4d4a-8f6f-9c149781f05a" />
+
+## 2. Successful GitHub Actions CI/CD execution.
+
 <img width="1893" height="559" alt="image" src="https://github.com/user-attachments/assets/3900a2bc-54a2-4e30-b4cd-37891b3897aa" />
+
 <img width="940" height="415" alt="image" src="https://github.com/user-attachments/assets/b5c10c78-32b7-4a50-b46a-07e4682b93ba" />
+
 <img width="947" height="326" alt="image" src="https://github.com/user-attachments/assets/3ff4db73-ab61-4678-86c0-b9616cf677fd" />
 
-3. Docker image published in Amazon ECR.
+## 3. Docker image published in Amazon ECR.
+
+<img width="955" height="286" alt="image" src="https://github.com/user-attachments/assets/1430f66e-0445-4d5d-8e09-a102081ea74f" />
+
 <img width="952" height="358" alt="image" src="https://github.com/user-attachments/assets/63ba8383-e0e4-4821-99ca-a8edfd3fa84b" />
+
 <img width="944" height="453" alt="image" src="https://github.com/user-attachments/assets/1778b7d8-7208-414a-8872-ea9cd793f90f" />
 
-4. Running Docker container on the EC2 instance.
+## 4. Running Docker container on the EC2 instance.
+
 <img width="1894" height="342" alt="image" src="https://github.com/user-attachments/assets/fc01aa4c-582e-4e83-aa6d-d64132df070e" />
-5. Interactive AWS deployment architecture.
+
+## 5. Interactive AWS deployment architecture.
+
 <img width="1561" height="682" alt="image" src="https://github.com/user-attachments/assets/1340a88f-7386-401b-92fa-d0473e281d8e" />
 
 ## Skills Demonstrated
