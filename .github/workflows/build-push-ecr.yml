@@ -83,7 +83,7 @@ jobs:
           exit 1
         fi
 
-echo "Restaurant website container is running."   
+        echo "Restaurant website container is running."   
 
         echo "Restaurant website deployment successful."
         EOF
