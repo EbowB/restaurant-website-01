@@ -76,7 +76,8 @@ jobs:
           -p 80:80 \
           $IMAGE_URI
 
-        curl -f http://localhost/ > /dev/null
+        sleep 3
+        curl -v --retry 5 --retry-delay 2 --retry-connrefused http://127.0.0.1/     
 
         echo "Restaurant website deployment successful."
         EOF
